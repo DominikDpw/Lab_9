@@ -20,7 +20,7 @@ int  backsubst(Matrix *x, Matrix *mat, Matrix *b)
 			pom += mat->data[i][j] * x->data[j][0];
 		}
 
-		x->data[i][0] = (b->data[i][0]-pom) / mat->[i][i];
+		x->data[i][0] = (b->data[i][0]-pom) / mat->data[i][i];
 	}
 	return 0;
 }
